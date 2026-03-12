@@ -1,0 +1,17 @@
+Version 1.2.1
+- Fixed a bug that caused an error if the cel of a layer in a frame is empty
+Version 1.2.0
+- Specular Highlights now match the "Ambient Color" if Ambient Lighting is enabled
+- Renamed "Specular Intensity" to "Shininess"
+- "Shininess" is now on a slider from 0 to 255 for easier editing. The range was chosen to match the grayscale color values used for the Specular Map
+- "Shininess" is now disabled if a Specular Map is used. After all, the specular map defines how shiny a pixel is and should, thus, override "Shininess"
+ 
+Version 1.1.0
+- Renamed Menu Item to 'Normal Mapping (Shading)'
+- Updated UI in an attempt to improve user experience
+- Output layer will be automatically generated if it doesn't exist already
+- Made all variables & methods members of the Shader object to avoid potential conflicts with other extensions
+-  Fixed a bug where the calculation is wrong if the images are not exactly the same size (since images are not necessarily the same as sprite size)
+
+Version 1.0.0
+- Release

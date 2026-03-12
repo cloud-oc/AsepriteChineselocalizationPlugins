@@ -1,0 +1,25 @@
+{
+    "name": "Normal Shading",
+    "displayName": "Aseprite Normal Shading",
+    "description": "A Blinn-Phong Shader implementation for Aseprite",
+    "version": "1.2.1",
+    "author": {
+      "name": "Mooosik",
+      "email": "",
+      "url": "https://mooosik.itch.io/"
+    },
+    "contributors": [],
+    "publisher": "Mooosik",
+    "license": "CC-BY-4.0",
+    "categories": [
+      "Scripts"
+    ],
+    "contributes": {
+      "scripts": [
+        {
+          "path": "./extension.lua"
+        }
+      ]
+    }
+  }
+  
